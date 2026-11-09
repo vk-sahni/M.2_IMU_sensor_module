@@ -1,0 +1,249 @@
+11-10 03:02:55 com_github_MitjaNemec_Archive3DModels.action_archive_3d_models 238:Plugin executed on: 'linux'
+11-10 03:02:55 com_github_MitjaNemec_Archive3DModels.action_archive_3d_models 239:Plugin executed with python version: '3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]'
+11-10 03:02:55 com_github_MitjaNemec_Archive3DModels.action_archive_3d_models 240:KiCad build version: 10.0.8-10.0.8~ubuntu24.04.1
+11-10 03:02:55 com_github_MitjaNemec_Archive3DModels.action_archive_3d_models 241:Plugin version: 1.0.15
+11-10 03:02:55 com_github_MitjaNemec_Archive3DModels.action_archive_3d_models 246:Screen sizes: [wx.Size(1920, 1080)]
+11-10 03:02:55 com_github_MitjaNemec_Archive3DModels.action_archive_3d_models 253:Dialog size: wx.Size(213, 81)
+11-10 03:02:55 com_github_MitjaNemec_Archive3DModels.action_archive_3d_models 255:Char size: 17
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 30:Starting to archive 3D models
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: U4
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KIPRJMOD}/3d/APS6404L-3SQR-SN_APY.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KIPRJMOD}/3d/APS6404L-3SQR-SN_APY.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: TP2
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: TP4
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C23
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: TP5
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: J3
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${LIB}/ul_1051620001/KiCADv6/1051620001--3DModel-STEP-510211.STEP
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${LIB}/ul_1051620001/KiCADv6/1051620001--3DModel-STEP-510211.STEP
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: TP3
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C24
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: TP1
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: R5
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: U3
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KIPRJMOD}/3d/SOIC_128JVSIQ_WIN.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KIPRJMOD}/3d/SOIC_128JVSIQ_WIN.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C22
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: J2
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C17
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C36
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C5
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C19
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: L1
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: L4
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C34
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: SW2
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_Push_SPST_NO_Alps_SKRK.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_Push_SPST_NO_Alps_SKRK.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: X1
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KIPRJMOD}/3d/ABM8-272-T3_ABR.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KIPRJMOD}/3d/ABM8-272-T3_ABR.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: L5
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C14
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: R11
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C27
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C12
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C32
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C39
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C2
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: R14
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C3
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C11
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C20
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: R2
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C29
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: L3
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C8
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C18
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C9
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: U2
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KIPRJMOD}/3d/QFN-80_RP2354B_RPI.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KIPRJMOD}/3d/QFN-80_RP2354B_RPI.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C4
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: CR1
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: U5
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Package_LGA.3dshapes/Bosch_LGA-8_2.5x2.5mm_P0.65mm_ClockwisePinNumbering.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Package_LGA.3dshapes/Bosch_LGA-8_2.5x2.5mm_P0.65mm_ClockwisePinNumbering.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C37
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C26
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C21
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C38
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: R4
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C10
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C30
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C13
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C42
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: R6
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C35
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: D3
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C25
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: D2
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: U8
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KIPRJMOD}/3d/SOT-89-5_TOR.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KIPRJMOD}/3d/SOT-89-5_TOR.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: U6
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KIPRJMOD}/3d/QFN24_3X3X1_IVS.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KIPRJMOD}/3d/QFN24_3X3X1_IVS.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: SW1
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_Push_SPST_NO_Alps_SKRK.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_Push_SPST_NO_Alps_SKRK.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: U9
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KIPRJMOD}/3d/SOT-89-5_TOR.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KIPRJMOD}/3d/SOT-89-5_TOR.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C15
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: R10
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: CR2
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KIPRJMOD}/3d/SOD523_NXP.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KIPRJMOD}/3d/SOD523_NXP.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: U1
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KIPRJMOD}/3d/SOT-89-5_TOR.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KIPRJMOD}/3d/SOT-89-5_TOR.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C1
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: R9
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C16
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C28
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: CR3
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KIPRJMOD}/3d/SOD523_NXP.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KIPRJMOD}/3d/SOD523_NXP.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C6
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: R12
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: D1
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: R7
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C31
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C7
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C41
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C40
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: R8
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: R1
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: R13
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: R3
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: L2
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 51:Getting 3D models for footprint of: C33
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 63:Trying to copy: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
+11-10 03:02:57 com_github_MitjaNemec_Archive3DModels.archive_3d_models 150:Remapping: ${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step
