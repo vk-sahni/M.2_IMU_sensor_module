@@ -1,0 +1,88 @@
+(footprint "L_2016_AOTA-B201610S"
+	(version 20240108)
+	(generator "pcbnew")
+	(layer "F.Cu")
+	(descr "2.0 x 1.6 x 1.0 mm power inductor, pad 1 = dot side")
+	(tags "inductor 2016")
+	(property "Reference" "REF**"
+		(at 0 -1.8 0)
+		(layer "F.SilkS")
+		(uuid "ad9be301-b8de-4f20-a6d4-86585c75d085")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "L_2016_AOTA-B201610S"
+		(at 0 1.8 0)
+		(layer "F.Fab")
+		(uuid "dd35f69c-e5b1-4cdf-94f7-7d2efae64754")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -1.5 -1.1)
+		(end 1.5 1.1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "0e5d652a-3001-4651-b042-654c56f33e39")
+	)
+	(fp_rect
+		(start -1 -0.8)
+		(end 1 0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "cac1d568-88b0-41db-b7fc-f6a22bab851b")
+	)
+	(fp_circle
+		(center -1.65 0)
+		(end -1.6 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "b1e6d982-632d-407d-b17d-8ad759843502")
+	)
+	(pad "1" smd roundrect
+		(at -0.85 0)
+		(size 0.85 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "b17cd23e-25ce-4f02-bfba-8b5543c8f39d")
+	)
+	(pad "2" smd roundrect
+		(at 0.85 0)
+		(size 0.85 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "ae2bb8ce-b16f-46e0-a8fa-4f633878db81")
+	)
+	(model "${KIPRJMOD}/packages3D/L_2016_AOTA-B201610S.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

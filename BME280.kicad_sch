@@ -592,7 +592,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Sensor_Motion:MPU-9250"
+		(symbol "M2_IMU:ICM-42688-P"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -608,7 +608,7 @@
 					)
 				)
 			)
-			(property "Value" "MPU-9250"
+			(property "Value" "ICM-42688-P"
 				(at 7.62 -19.05 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -618,7 +618,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Sensor_Motion:InvenSense_QFN-24_3x3mm_P0.4mm"
+			(property "Footprint" "Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y"
 				(at 0 -25.4 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -629,7 +629,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://invensense.tdk.com/wp-content/uploads/2015/02/PS-MPU-9250A-01-v1.1.pdf"
+			(property "Datasheet" "https://invensense.tdk.com/wp-content/uploads/2020/04/ds-000347_icm-42688-p-datasheet.pdf"
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -640,7 +640,7 @@
 					)
 				)
 			)
-			(property "Description" "InvenSense 9-Axis Motion Sensor, Accelerometer, Gyroscope, Compass, I2C/SPI"
+			(property "Description" "6-axis accelerometer and gyroscope, 1.71V-3.6V, I2C/SPI, LGA-14"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -651,7 +651,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "mems magnetometer"
+			(property "ki_keywords" "imu accelerometer gyroscope"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -662,7 +662,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "*QFN?24*3x3mm*P0.4mm*"
+			(property "ki_fp_filters" "LGA*3x2.5mm*P0.5mm*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -673,272 +673,24 @@
 					)
 				)
 			)
-			(symbol "MPU-9250_0_1"
-				(rectangle
-					(start -12.7 17.78)
-					(end 12.7 -17.78)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
+			(symbol "ICM-42688-P_0_1"
+				(rectangle (start -12.7 17.78) (end 12.7 -17.78) (stroke (width 0.254) (type default)) (fill (type background)))
 			)
-			(symbol "MPU-9250_1_1"
-				(pin input line
-					(at 17.78 -7.62 180)
-					(length 5.08)
-					(name "RESV_VDDIO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output clock
-					(at 17.78 0 180)
-					(length 5.08)
-					(name "AUX_CL"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -2.54 22.86 270)
-					(length 5.08)
-					(name "VDDIO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -17.78 5.08 0)
-					(length 5.08)
-					(name "AD0/MISO"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 17.78 -5.08 180)
-					(length 5.08)
-					(name "REGOUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -17.78 -5.08 0)
-					(length 5.08)
-					(name "FSYNC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 17.78 7.62 180)
-					(length 5.08)
-					(name "INT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 2.54 22.86 270)
-					(length 5.08)
-					(name "VDD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 -22.86 90)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "18"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 17.78 -10.16 180)
-					(length 5.08)
-					(name "RESV_GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "20"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at 17.78 2.54 180)
-					(length 5.08)
-					(name "AUX_DA"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "21"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -17.78 0 0)
-					(length 5.08)
-					(name "~{CS}"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "22"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -17.78 2.54 0)
-					(length 5.08)
-					(name "SCL/SCLK"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "23"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin bidirectional line
-					(at -17.78 7.62 0)
-					(length 5.08)
-					(name "SDA/MOSI"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "24"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
+			(symbol "ICM-42688-P_1_1"
+				(pin bidirectional line (at -17.78 7.62 0) (length 5.08) (name "SDA/SDI" (effects (font (size 1.27 1.27)))) (number "14" (effects (font (size 1.27 1.27)))))
+				(pin bidirectional line (at -17.78 5.08 0) (length 5.08) (name "AD0/SDO" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))
+				(pin input line (at -17.78 2.54 0) (length 5.08) (name "SCL/SCLK" (effects (font (size 1.27 1.27)))) (number "13" (effects (font (size 1.27 1.27)))))
+				(pin input line (at -17.78 0 0) (length 5.08) (name "~{CS}" (effects (font (size 1.27 1.27)))) (number "12" (effects (font (size 1.27 1.27)))))
+				(pin bidirectional line (at -17.78 -5.08 0) (length 5.08) (name "INT2/FSYNC/CLKIN" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.27 1.27)))))
+				(pin power_in line (at -2.54 22.86 270) (length 5.08) (name "VDDIO" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))
+				(pin power_in line (at 2.54 22.86 270) (length 5.08) (name "VDD" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27)))))
+				(pin power_in line (at 0 -22.86 90) (length 5.08) (name "GND" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27)))))
+				(pin passive line (at 2.54 -22.86 90) (length 5.08) (name "RESV_GND" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27)))))
+				(pin output line (at 17.78 7.62 180) (length 5.08) (name "INT1" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))
+				(pin no_connect line (at 17.78 0 180) (length 5.08) (name "RESV" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
+				(pin no_connect line (at 17.78 -2.54 180) (length 5.08) (name "RESV" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))
+				(pin no_connect line (at 17.78 -5.08 180) (length 5.08) (name "RESV" (effects (font (size 1.27 1.27)))) (number "10" (effects (font (size 1.27 1.27)))))
+				(pin no_connect line (at 17.78 -7.62 180) (length 5.08) (name "RESV" (effects (font (size 1.27 1.27)))) (number "11" (effects (font (size 1.27 1.27)))))
 			)
 			(embedded_fonts no)
 		)
@@ -1249,10 +1001,6 @@
 		(at 204.47 128.27)
 		(uuid "b1e0fb7b-d3b8-4180-ac38-857db48e6bd1")
 	)
-	(no_connect
-		(at 204.47 125.73)
-		(uuid "c085c930-936b-4980-8643-c97d5271ae63")
-	)
 	(wire
 		(pts
 			(xy 107.95 101.6) (xy 107.95 104.14)
@@ -1335,16 +1083,6 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 142.24) (xy 218.44 144.78)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "24f475c3-993a-48e3-a516-7502a75bdfd7")
-	)
-	(wire
-		(pts
 			(xy 156.21 106.68) (xy 156.21 107.95)
 		)
 		(stroke
@@ -1405,26 +1143,6 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 124.46) (xy 219.71 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "38fcaec5-eddc-4968-93fa-747f2c9a350b")
-	)
-	(wire
-		(pts
-			(xy 210.82 149.86) (xy 210.82 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "39e02202-2dca-4eeb-b004-ac3f32e3ef7e")
-	)
-	(wire
-		(pts
 			(xy 157.48 133.35) (xy 157.48 143.51)
 		)
 		(stroke
@@ -1452,16 +1170,6 @@
 			(type default)
 		)
 		(uuid "531b177c-8f55-4ef2-b168-a69ea722dfcb")
-	)
-	(wire
-		(pts
-			(xy 204.47 135.89) (xy 212.09 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "54e71667-71b9-4a4b-a080-dfbe3376d177")
 	)
 	(wire
 		(pts
@@ -1585,16 +1293,6 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 137.16) (xy 218.44 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9630b02a-f67a-4675-a638-876a93ef37b9")
-	)
-	(wire
-		(pts
 			(xy 144.78 130.81) (xy 144.78 123.19)
 		)
 		(stroke
@@ -1665,16 +1363,6 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 118.11) (xy 212.09 135.89)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d7b8b04a-4629-4617-b6ff-0cd73c58c1ef")
-	)
-	(wire
-		(pts
 			(xy 222.25 39.37) (xy 222.25 46.99)
 		)
 		(stroke
@@ -1692,16 +1380,6 @@
 			(type default)
 		)
 		(uuid "dbdd614d-0a85-4d40-a47c-bd4e9171a16f")
-	)
-	(wire
-		(pts
-			(xy 210.82 138.43) (xy 204.47 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dd5075fe-761b-4b44-aa67-f5ee2c377df5")
 	)
 	(wire
 		(pts
@@ -1752,16 +1430,6 @@
 			(type default)
 		)
 		(uuid "ebb4d1ab-2c35-46a8-9092-4d10270f1d5e")
-	)
-	(wire
-		(pts
-			(xy 218.44 133.35) (xy 204.47 133.35)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fb0c5b76-f125-4126-879d-216ef7a93ae5")
 	)
 	(wire
 		(pts
@@ -1908,6 +1576,54 @@
 				(justify left)
 			)
 		)
+	)
+	(global_label "MPU_INT"
+		(shape bidirectional)
+		(at 219.71 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7342800a-41ff-409a-8d84-59d20e3fa92b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 219.71 120.65 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 204.47 130.81)
+		(uuid "a145a910-1811-4b50-a84d-cb208b4fd59d")
+	)
+	(no_connect
+		(at 204.47 133.35)
+		(uuid "8a145986-103f-44a4-b4c1-ab27ab8c93d2")
+	)
+	(no_connect
+		(at 204.47 135.89)
+		(uuid "d0cac7fe-2ce9-4073-9f0e-1ef7745bf43c")
+	)
+	(wire
+		(pts
+			(xy 186.69 151.13) (xy 189.23 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5b9426b-507b-4262-a537-f1c074f5bd6f")
+	)
+	(junction
+		(at 186.69 151.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8c785385-65de-4477-9601-0e9154bb4dee")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -2454,84 +2170,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 210.82 149.86 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "167dbc4c-4996-45a5-bb6b-61af5b6dba1d")
-		(property "Reference" "#PWR093"
-			(at 210.82 156.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 210.82 154.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 210.82 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 210.82 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 210.82 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1e4fdc41-a91c-46b2-99dc-17ea3e52ecc5")
-		)
-		(instances
-			(project "PCIe_Pie"
-				(path "/e8f96bd5-4cda-4db8-872b-4e3661265ae5/82bfe7b3-f54b-4b1e-a08f-b8079b5f4b76"
-					(reference "#PWR093")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 144.78 130.81 0)
 		(unit 1)
 		(body_style 1)
@@ -2764,84 +2402,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 219.71 124.46 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "20efe845-f5c3-49a2-92f3-c59027b39751")
-		(property "Reference" "#PWR094"
-			(at 219.71 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 219.71 129.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 219.71 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 219.71 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 219.71 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c174183d-ce24-4756-9e30-c22178f88e15")
-		)
-		(instances
-			(project "PCIe_Pie"
-				(path "/e8f96bd5-4cda-4db8-872b-4e3661265ae5/82bfe7b3-f54b-4b1e-a08f-b8079b5f4b76"
-					(reference "#PWR094")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_US")
 		(at 107.95 107.95 0)
 		(mirror y)
@@ -2925,7 +2485,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Sensor_Motion:MPU-9250")
+		(lib_id "M2_IMU:ICM-42688-P")
 		(at 186.69 128.27 0)
 		(unit 1)
 		(body_style 1)
@@ -2937,7 +2497,7 @@
 		(fields_autoplaced yes)
 		(uuid "47b93d66-661e-459b-abf5-cd48c30c3912")
 		(property "Reference" "U6"
-			(at 188.8333 148.59 0)
+			(at 200.66 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2947,8 +2507,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MPU-9250"
-			(at 188.8333 151.13 0)
+		(property "Value" "ICM-42688-P"
+			(at 200.66 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2958,7 +2518,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Sensor_Motion:InvenSense_QFN-24_3x3mm_P0.4mm"
+		(property "Footprint" "Package_LGA:LGA-14_3x2.5mm_P0.5mm_LayoutBorder3x4y"
 			(at 186.69 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -2969,7 +2529,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://invensense.tdk.com/wp-content/uploads/2015/02/PS-MPU-9250A-01-v1.1.pdf"
+		(property "Datasheet" "https://invensense.tdk.com/wp-content/uploads/2020/04/ds-000347_icm-42688-p-datasheet.pdf"
 			(at 186.69 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -2980,7 +2540,7 @@
 				)
 			)
 		)
-		(property "Description" "InvenSense 9-Axis Motion Sensor, Accelerometer, Gyroscope, Compass, I2C/SPI"
+		(property "Description" "6-axis accelerometer and gyroscope, 1.71V-3.6V, I2C/SPI, LGA-14"
 			(at 186.69 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -2991,47 +2551,47 @@
 				)
 			)
 		)
-		(pin "18"
-			(uuid "b136a91a-7ecd-4eb8-ac25-373052b2ac80")
-		)
-		(pin "12"
-			(uuid "f969aef1-4916-4c1d-90b0-58eafc73a0c2")
-		)
-		(pin "13"
-			(uuid "1ab5b7f0-48b6-453e-9b4b-562a9c53592f")
-		)
-		(pin "22"
-			(uuid "8561830d-d184-47ed-979a-6f10f9ed80e7")
-		)
-		(pin "8"
-			(uuid "b6abe142-7103-4eea-8550-94db3e7bae09")
-		)
-		(pin "11"
-			(uuid "9fcf157c-631c-49d5-b395-20d90609db8c")
-		)
-		(pin "20"
-			(uuid "ed7e3913-361a-43fc-8e68-b57f4d242078")
+		(pin "14"
+			(uuid "e0f2d51a-7ae5-4a3d-97da-227b3f25a347")
 		)
 		(pin "1"
-			(uuid "889ce784-a5e3-47fa-a8eb-435f4d6d66fc")
+			(uuid "56fdaece-ab96-4e7a-802b-555cde7ff3d5")
 		)
-		(pin "10"
-			(uuid "81fc684e-9938-49df-af5d-db9781293980")
+		(pin "13"
+			(uuid "caaa45c9-4806-47bd-9f3e-dc1ad4d48279")
+		)
+		(pin "12"
+			(uuid "b5bbf1a2-aa61-484a-bed2-4945fdde5db0")
 		)
 		(pin "9"
-			(uuid "cced66e9-ac0a-420d-97c7-16f970f26c7b")
+			(uuid "ec9cb9fc-32b7-403c-b79b-6ff89fdf35e1")
 		)
-		(pin "21"
-			(uuid "f43d711a-d0e9-460e-b689-47de097faf0d")
+		(pin "5"
+			(uuid "60631a6e-fec1-4c2f-ab15-7caf1003acc6")
+		)
+		(pin "8"
+			(uuid "1c3e64b5-3a45-4498-917a-10565512caa5")
+		)
+		(pin "6"
+			(uuid "a9b88f2c-b07c-4bc0-a9db-4d5fea48518c")
 		)
 		(pin "7"
-			(uuid "44f070d1-144f-4d0e-a7e0-2ac13337b25d")
+			(uuid "df24acea-8924-4957-91f9-28a248338b1a")
 		)
-		(pin "23"
-			(uuid "de400e58-09b1-483c-a144-44f4dded5ad6")
+		(pin "4"
+			(uuid "34c45526-1ed6-4782-8b02-3b01114aef1a")
 		)
-		(pin "24"
-			(uuid "f8a99cc6-e65d-481c-b4ed-0c2af32f1f08")
+		(pin "2"
+			(uuid "c14cb2b2-1202-484c-ac6c-3d7d56a31ce8")
+		)
+		(pin "3"
+			(uuid "e432a8d6-494e-4f95-979d-28ab993c92d7")
+		)
+		(pin "10"
+			(uuid "ae2e290d-d330-453c-8070-c78272bda5d3")
+		)
+		(pin "11"
+			(uuid "19b2e4fb-5ba5-4025-a1d5-55029d5ecf98")
 		)
 		(instances
 			(project "PCIe_Pie"
@@ -3357,83 +2917,6 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 212.09 118.11 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "73d22636-55e6-4d84-9810-1994dd53ce74")
-		(property "Reference" "#PWR0112"
-			(at 212.09 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MPU_3.3V"
-			(at 212.09 110.236 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 212.09 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 212.09 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 212.09 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "08ac5c9f-4ffc-42f1-aaec-5294f9c1166e")
-		)
-		(instances
-			(project "PCIe_Pie"
-				(path "/e8f96bd5-4cda-4db8-872b-4e3661265ae5/82bfe7b3-f54b-4b1e-a08f-b8079b5f4b76"
-					(reference "#PWR0112")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
 		(at 184.15 99.06 0)
 		(unit 1)
 		(body_style 1)
@@ -3582,84 +3065,6 @@
 			(project "PCIe_Pie"
 				(path "/e8f96bd5-4cda-4db8-872b-4e3661265ae5/82bfe7b3-f54b-4b1e-a08f-b8079b5f4b76"
 					(reference "#PWR077")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 218.44 144.78 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "81ac35fc-1ba3-46a8-85e4-e7f1b0de5816")
-		(property "Reference" "#PWR096"
-			(at 218.44 151.13 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 218.44 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 218.44 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 218.44 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 218.44 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "be063887-9929-40c1-b3c7-29252ef0cfd7")
-		)
-		(instances
-			(project "PCIe_Pie"
-				(path "/e8f96bd5-4cda-4db8-872b-4e3661265ae5/82bfe7b3-f54b-4b1e-a08f-b8079b5f4b76"
-					(reference "#PWR096")
 					(unit 1)
 				)
 			)
@@ -4944,88 +4349,6 @@
 			(project "PCIe_Pie"
 				(path "/e8f96bd5-4cda-4db8-872b-4e3661265ae5/82bfe7b3-f54b-4b1e-a08f-b8079b5f4b76"
 					(reference "#PWR069")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 218.44 139.7 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d92f7f2f-26fe-4beb-aa9e-27f14f20364d")
-		(property "Reference" "C34"
-			(at 220.98 138.4299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "0.1uF"
-			(at 220.98 140.9699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 218.44 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 218.44 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 218.44 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "132c17c9-36bf-43eb-8e6f-eb5a21de8392")
-		)
-		(pin "1"
-			(uuid "79ce17d3-7afb-453d-bea1-29b400e53735")
-		)
-		(instances
-			(project "PCIe_Pie"
-				(path "/e8f96bd5-4cda-4db8-872b-4e3661265ae5/82bfe7b3-f54b-4b1e-a08f-b8079b5f4b76"
-					(reference "C34")
 					(unit 1)
 				)
 			)

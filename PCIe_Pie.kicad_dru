@@ -1,0 +1,6 @@
+(version 1)
+# M.2 edge fingers are 0.35 mm wide on a 0.5 mm pitch, so the gap is fixed at 0.15 mm.
+(rule "M.2 edge fingers"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('J2') && B.memberOfFootprint('J2')")
+	(constraint clearance (min 0.15mm))
+)

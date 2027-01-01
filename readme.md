@@ -1,25 +1,26 @@
 # M.2 RP2350 IMU Sensor Module
 
-A KiCad hardware design for a compact M.2 Key A sensor module built around the Raspberry Pi RP2350B. The board combines an MPU-9250 motion sensor and a BME280 environmental sensor, with UAV and ArduPilot integration as the intended use case.
+A KiCad hardware design for a compact M.2 Key A sensor module built around the Raspberry Pi RP2350B. The board combines an ICM-42688-P 6-axis motion sensor and a BME280 environmental sensor, with UAV and ArduPilot integration as the intended use case.
 
-> **Project status:** Work in progress. The repository contains KiCad design files only; it does not include firmware or establish plug-and-play ArduPilot compatibility. The current design has outstanding KiCad ERC/DRC violations and is not ready for fabrication or flight use.
+> **Project status:** Work in progress. The repository contains KiCad design files only; it does not include firmware or establish plug-and-play ArduPilot compatibility. The layout is fully routed and passes KiCad DRC with no errors, but ERC has not been re-run and no board has been built or tested. Do not use it for flight.
 
 ## GitHub repository description
 
-> KiCad design for an M.2 Key A RP2350B sensor module featuring an MPU-9250 IMU and BME280, intended for UAV and ArduPilot integration experiments.
+> KiCad design for an M.2 Key A RP2350B sensor module featuring an ICM-42688-P IMU and BME280, intended for UAV and ArduPilot integration experiments.
 
 ## Design overview
 
 - **MCU:** RP2350B
-- **IMU:** MPU-9250 (accelerometer, gyroscope, and magnetometer)
+- **IMU:** ICM-42688-P (accelerometer and gyroscope; no magnetometer), I2C address 0x68, interrupt on GPIO6
 - **Environmental sensor:** BME280 (pressure, temperature, and humidity)
 - **Memory:** W25Q128JVSIQ QSPI flash and APS6404L PSRAM
 - **Removable storage:** MicroSD card socket
 - **Host connection:** M.2 Key A edge connector
-- **Other interfaces:** USB Type-C, SWD test points, and status LEDs
-- **Power:** On-board XC6220 3.3 V regulators
+- **Other interfaces:** USB 2.0 through the M.2 connector, SWD test points, and a power LED
+- **Power:** 3.3 V from the M.2 slot, with ferrite-filtered rails for each sensor
+- **Board:** 30 x 30 mm, 4 layers, 0.8 mm thick
 
-The M.2 connector schematic maps 5 V power and sensor I2C signals, including separate `SDA`/`SCL` and `MPU_SDA`/`MPU_SCL` nets. Check the full schematic and target host pinout before connecting the module; M.2 is a connector format, not a guarantee of electrical or firmware compatibility.
+The M.2 connector schematic maps 3.3 V power and sensor I2C signals, including separate `SDA`/`SCL` and `MPU_SDA`/`MPU_SCL` nets. Check the full schematic and target host pinout before connecting the module; M.2 is a connector format, not a guarantee of electrical or firmware compatibility.
 
 ## ArduPilot integration
 
@@ -32,8 +33,9 @@ Before attempting integration, verify the M.2 host pinout and voltage levels, de
 - `PCIe_Pie.kicad_pro` — KiCad project settings
 - `PCIe_Pie.kicad_sch` and the other `*.kicad_sch` files — top-level and hierarchical schematics
 - `PCIe_Pie.kicad_pcb` — PCB layout
-- `CM4IO.pretty/` — project footprint library
-- `CM4IO.3dshapes/` — 3D models used by footprints
+- `PCIe_Pie.kicad_dru` — custom design rule for the M.2 edge fingers
+- `lib/` — project symbol (ICM-42688-P) and footprint (2016 inductor)
+- `packages3D/` — 3D models used by footprints
 - `sym-lib-table`, `fp-lib-table` — KiCad library table configuration
 
 ## Open the design
@@ -44,7 +46,7 @@ Before attempting integration, verify the M.2 host pinout and voltage levels, de
 
 ## Validation status
 
-KiCad command-line ERC and DRC checks run against the current design reported outstanding violations, including unconnected items. Review and resolve these in KiCad before generating manufacturing files. No fabrication outputs, assembled-board test results, sensor calibration results, or flight-test results are included in this repository.
+KiCad DRC reports no errors and no unconnected items; the remaining warnings are silkscreen and library-copy notices. ERC still needs to be run on the current schematic. The SW1/SW2 buttons are 1.9 mm tall, above the 1.5 mm M.2 component height limit, so check clearance or choose a lower part before fabrication. No fabrication outputs, assembled-board test results, sensor calibration results, or flight-test results are included in this repository.
 
 ## Safety
 
@@ -53,4 +55,4 @@ Treat the design as experimental. Verify the schematic, PCB rules, power rails, 
 ## References
 
 - [ArduPilot sensor drivers and supported communication protocols](https://ardupilot.org/dev/docs/code-overview-sensor-drivers.html)
-- [MPU-9250 datasheet](https://invensense.tdk.com/wp-content/uploads/2015/02/PS-MPU-9250A-01-v1.1.pdf)
+- [ICM-42688-P product page and datasheet](https://invensense.tdk.com/products/motion-tracking/6-axis/icm-42688-p/)

@@ -1,0 +1,8 @@
+.history/
+.mcp-backups/
+*.lck
+*.kicad_prl
+*_drc_violations.json
+fp-info-cache
+_autosave-*
+*-backups/

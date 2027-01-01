@@ -8,4 +8,5 @@
 	(lib (name "PESD5V0S1BB") (type "KiCad") (uri "${LIB}/ul_PESD5V0S1BB/KiCADv6") (options "") (descr ""))
 	(lib (name "BME280") (type "KiCad") (uri "${LIB}/BME280") (options "") (descr ""))
 	(lib (name "SD-CARD") (type "KiCad") (uri "/home/vishal/Documents/Vishal/UPWORK/Hardware/lib/ul_1051620001/KiCADv6/2026-10-08_21-35-57.kicad_sym") (options "") (descr ""))
+	(lib (name "M2_IMU") (type "KiCad") (uri "${KIPRJMOD}/lib/M2_IMU.kicad_sym") (options "") (descr "ICM-42688-P symbol"))
 )
