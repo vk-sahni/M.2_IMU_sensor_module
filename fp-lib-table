@@ -6,4 +6,5 @@
 	(lib (name "APS6404L-3SQR-SN") (type "KiCad") (uri "${LIB}/ul_APS6404L-3SQR-SN/KiCADv6/footprints.pretty") (options "") (descr ""))
 	(lib (name "MBRM140T1G") (type "KiCad") (uri "${LIB}/ul_MBRM140T1G/KiCADv6/footprints.pretty") (options "") (descr ""))
 	(lib (name "PESD5V0S1BB") (type "KiCad") (uri "${LIB}/ul_PESD5V0S1BB/KiCADv6/footprints.pretty") (options "") (descr ""))
+	(lib (name "M2_Module") (type "KiCad") (uri "${KIPRJMOD}/lib/M2_Module.pretty") (options "") (descr "Project footprints"))
 )
